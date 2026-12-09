@@ -2,7 +2,7 @@
 name = "base-web-content-macros"
 version = "0.1.0"
 edition = "2024"
-rust-version = "1.87"
+rust-version = "1.88"
 license = "MIT"
 description = "The derive macros for base-web-content declarations"
 repository = "https://github.com/base-rs/base-web-content"

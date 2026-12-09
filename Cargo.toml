@@ -2,7 +2,7 @@
 name = "base-web-content"
 version = "0.1.0"
 edition = "2024"
-rust-version = "1.87"
+rust-version = "1.88"
 license = "MIT"
 description = "Declarative, limited parsing of web request content, such as forms, without I/O"
 repository = "https://github.com/base-rs/base-web-content"
